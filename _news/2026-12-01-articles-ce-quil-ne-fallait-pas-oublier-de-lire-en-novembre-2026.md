@@ -1,7 +1,7 @@
 ---
 layout: news
 title: Articles - Ce qu'il ne fallait pas oublier de lire en novembre 2026
-date: 2026-11-29
+date: 2026-11-30
 ---
 
 Voici un résumé des différents articles que j'ai partagé sur les réseaux sociaux en novembre 2026.
@@ -48,7 +48,6 @@ C'est un peu en vrac, mais je vais voir pour essayer de mettre des catégories p
 - [[In preview] Public Preview: Microsoft Copilot harness support in Foundry Toolkit for VS Code](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=581468)
 - [[In preview] Public Preview: Multi-turn evaluation in Microsoft Foundry](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=581746)
 - [[In preview] Public Preview: Programmed Training in Microsoft Foundry](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=581713)
-- [[In preview] Public Preview: Azure Firewall for Containers](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=581963)
 - [[Launched] Generally Available: Azure Cobalt 200 Arm-based Dpsv7, Dplsv7, Epsv7, Mpsv4, and Lpsv5-series Virtual Machines](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=564451)
 - [[In preview] Public Preview: Human annotation for agent evaluations in Microsoft Foundry](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=581358)
 - [[Launched] Generally Available: Agent insights in Microsoft Foundry](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=581363)
