@@ -1,13 +1,17 @@
 ---
 layout: news
 title: Articles - Ce qu'il ne fallait pas oublier de lire en décembre 2026
-date: 2026-12-14
+date: 2026-12-15
 ---
 
 Voici un résumé des différents articles que j'ai partagé sur les réseaux sociaux en décembre 2026.
 
 C'est un peu en vrac, mais je vais voir pour essayer de mettre des catégories pour les prochains mois.
 
+- [[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=582195)
+- [[In preview] Public Preview: IPv6 support for Azure Storage](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=582247)
+- [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/)
+- [[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=582081)
 - [[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=582395)
 - [[Launched] Generally Available: Configure server information exposure in Azure Application Gateway](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=582734)
 - [[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline](https://azure.microsoft.com/updates?WT.mc_id=AZ-MVP-4039694&id=582683)
