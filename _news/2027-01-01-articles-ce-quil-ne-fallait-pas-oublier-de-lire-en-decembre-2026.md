@@ -1,7 +1,7 @@
 ---
 layout: news
 title: Articles - Ce qu'il ne fallait pas oublier de lire en décembre 2026
-date: 2026-12-16
+date: 2026-12-17
 ---
 
 Voici un résumé des différents articles que j'ai partagé sur les réseaux sociaux en décembre 2026.
